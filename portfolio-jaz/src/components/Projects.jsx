@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { projects } from '../data/portfolio';
 import SectionTitle from './SectionTitle';
+import { Sparkle } from './Icon';
 import '../styles/sections/projects.css';
 
 const filters = ['Todos', 'Desarrollo', 'Diseño'];
@@ -55,6 +56,19 @@ export default function Projects() {
               <div className="project-body">
                 <h3>{p.title}</h3>
                 <p>{p.description}</p>
+                {p.myRole && (
+                  <div className="project-role">
+                    <span className="project-role-title mono">Mi parte</span>
+                    <ul>
+                      {p.myRole.map((r) => (
+                        <li key={r}>
+                          <Sparkle size={12} color="var(--rosa-frambuesa)" />
+                          {r}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
                 <ul className="tag-list">
                   {p.tags.map((t) => <li key={t} className="tag tag-small mono">{t}</li>)}
                 </ul>

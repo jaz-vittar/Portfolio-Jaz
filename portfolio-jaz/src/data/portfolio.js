@@ -96,7 +96,13 @@ export const projects = [
         kind: 'RED SOCIAL',
         category: 'Desarrollo',
         description: 'Red social para amantes de la música que desarrollé en equipo durante el curso de Rolling Code. Permite puntuar canciones y álbumes, escribir reseñas, crear playlists, descubrir artistas y conectar con personas de gustos musicales similares.',
-        tags: ['HTML', 'CSS'],
+        tags: ['HTML', 'CSS', 'Bootstrap'],
+        // "Mi parte": aparece en la tarjeta solo si el proyecto lo tiene
+        myRole: [
+            'Propuse y desarrollé la idea.',
+            'Aporté ideas para el diseño del mockup.',
+            'Desarrollé completas las páginas de perfil de usuario, configuración y error 404.',
+        ],
         image: '/listengram.png',
         demo: '#',
     },

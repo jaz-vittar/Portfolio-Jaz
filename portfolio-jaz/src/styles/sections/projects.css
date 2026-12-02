@@ -116,6 +116,45 @@
   font-size: 15px;
 }
 
+/* Apartado "Mi parte" */
+.project-role {
+  background: var(--beige-crema);
+  border-left: 3px solid var(--rosa-frambuesa);
+  border-radius: 0 14px 14px 0;
+  padding: 14px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.project-role-title {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--rosa-frambuesa);
+}
+
+.project-role ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.project-role li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.project-role li svg {
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
 .project-links {
   display: flex;
   gap: 20px;

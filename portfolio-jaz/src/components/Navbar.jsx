@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { navItems, links } from '../data/portfolio';
-import Icon from './Icon';
+import Icon, { Sparkle } from './Icon';
 import '../styles/sections/navbar.css';
 
 export default function Navbar() {
@@ -24,7 +24,7 @@ export default function Navbar() {
     <header className="navbar">
       <nav className="container navbar-inner" aria-label="Principal">
         <a href="#inicio" className="logo">
-          JAZMÍN<span>.</span>
+          JAZMÍN<span className="logo-star"><Sparkle color="currentColor" /></span>
         </a>
 
         <button

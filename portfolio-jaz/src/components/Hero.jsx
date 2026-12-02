@@ -10,7 +10,7 @@ export default function Hero() {
         <h1>
           Hola, soy
           <br />
-          <em>Jazmín Vittar.</em>
+          <em>Jazmín Vittar</em>
         </h1>
         <p className="hero-lead">Creo, desarrollo y transformo ideas a través de la tecnología.</p>
         <p className="hero-intro">

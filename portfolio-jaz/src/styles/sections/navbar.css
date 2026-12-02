@@ -27,6 +27,14 @@
   color: var(--rosa-frambuesa);
 }
 
+/* Estrella en lugar del punto de "JAZMÍN." (también la usa el footer) */
+.logo-star svg {
+  width: 0.6em;
+  height: 0.6em;
+  margin-left: 0.04em;
+  vertical-align: -0.35em; /* la apoya sobre la línea del texto, como un punto */
+}
+
 .navbar-links {
   display: flex;
   align-items: center;

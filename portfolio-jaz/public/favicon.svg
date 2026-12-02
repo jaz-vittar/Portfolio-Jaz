@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Fondo: rosa frambuesa -->
+  <rect width="64" height="64" rx="16" fill="#b96880"/>
+  <!-- "J" en serif, color blanco cálido -->
+  <text x="29" y="47" text-anchor="middle" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="44" font-weight="500" fill="#fffaf6">J</text>
+  <!-- Destello en lugar del punto, como en el logo "JAZMÍN." (misma estrella que Sparkle en Icon.jsx) -->
+  <path transform="translate(35 33)" fill="#e88fc8"
+        d="M12 2c.6 4.8 2.2 6.4 7 7-4.8.6-6.4 2.2-7 7-.6-4.8-2.2-6.4-7-7 4.8-.6 6.4-2.2 7-7z"/>
+</svg>

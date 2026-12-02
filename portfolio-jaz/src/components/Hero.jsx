@@ -1,5 +1,6 @@
 import Icon, { Sparkle } from './Icon';
 import foto from '../assets/jazmin.jpeg';
+import '../styles/sections/hero.css';
 
 export default function Hero() {
   return (
@@ -12,6 +13,13 @@ export default function Hero() {
           <em>Jazmín Vittar.</em>
         </h1>
         <p className="hero-lead">Creo, desarrollo y transformo ideas a través de la tecnología.</p>
+        <p className="hero-intro">
+          Soy desarrolladora Full Stack en formación. Me gusta crear proyectos que combinen
+          funcionalidad y una identidad visual cuidada.
+        </p>
+                <p className="hero-status mono">
+          <span className="dot" /> Buscando mi primera experiencia IT · Yerba Buena, Tucumán
+        </p>
         <div className="hero-actions">
           <a href="#proyectos" className="btn btn-primary">
             Ver proyectos <Icon name="arrowUpRight" size={16} strokeWidth={2} />
@@ -19,7 +27,6 @@ export default function Hero() {
           <a href="#sobre" className="btn btn-outline">Conoceme</a>
         </div>
       </div>
-
       <div className="hero-visual">
         <div className="blob blob-1" />
         <div className="blob blob-2" />

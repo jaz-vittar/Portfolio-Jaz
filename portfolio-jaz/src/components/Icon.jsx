@@ -14,7 +14,12 @@ const paths = {
   mail: <><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></>,
   layout: <><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M3 9h18M9 9v11" /></>,
   pen: <path d="M14.5 4.5l5 5L9 20H4v-5L14.5 4.5zM12.5 6.5l5 5" />,
-  copy: <><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 012-2h8" /></>,
+  type: <path d="M5 7V4h14v3M12 4v16M9 20h6" />,
+  shapes: <><circle cx="8" cy="8" r="4.5" /><rect x="11" y="11" width="9" height="9" rx="1" /></>,
+  eye: <><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></>,
+  compass: <><circle cx="12" cy="5" r="2" /><path d="M11 7L6 20M13 7l5 13M8.5 15h7" /></>,
+  landmark: <path d="M3 21h18M5 18v-7M9.5 18v-7M14.5 18v-7M19 18v-7M3 11l9-6 9 6z" />,
+  copy:<><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 012-2h8" /></>,
   check: <path d="M5 12.5l4.5 4.5L19 7.5" />,
   instagram:<><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><path d="M17.5 6.5v.01" /></>,
 };

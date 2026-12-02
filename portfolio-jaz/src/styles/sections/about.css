@@ -1,0 +1,55 @@
+.about-text {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.about-body {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  font-size: 17px;
+  line-height: 1.7;
+  padding-left: 100px;
+  max-width: calc(72ch + 100px); /* líneas no tan largas: se lee mejor a todo el ancho */
+}
+
+.about-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  width: 100%;
+  max-width: 680px; /* ancho máximo del bloque de tarjetas */
+  margin-inline: auto; /* centradas en la página */
+}
+
+.about-card {
+  background: var(--beige-rosado);
+  border-radius: var(--radius);
+  padding: 32px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.about-card h3 {
+  font-size: 21px;
+}
+
+.about-card p {
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .about-body {
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-cards {
+    grid-template-columns: 1fr;
+  }
+}

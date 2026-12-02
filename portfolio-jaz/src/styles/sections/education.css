@@ -1,0 +1,125 @@
+.timeline {
+  flex-grow: 2 !important;
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 28px;
+  border-left: 2px solid var(--rosa-viejo);
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.timeline-item {
+  position: relative;
+  background: var(--beige-crema);
+  border-radius: 22px;
+  padding: 26px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -38px;
+  top: 30px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--rosa-frambuesa);
+  border: 3px solid var(--blanco-calido);
+}
+
+.timeline-item h3 {
+  font-size: 22px;
+}
+
+.timeline-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.timeline-place {
+  font-weight: 500;
+}
+
+.timeline-item.is-upcoming {
+  background: transparent;
+  border: 2px dashed var(--rosa-viejo);
+}
+
+.timeline-item.is-upcoming::before {
+  background: var(--rosa-viejo);
+}
+
+.timeline-item p {
+  font-size: 15px;
+}
+
+/* Línea de tiempo horizontal (tarjetas intercaladas arriba / abajo) */
+@media (min-width: 901px) {
+  .timeline-horizontal {
+    display: grid;
+    grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+    grid-template-rows: auto 56px auto;
+    column-gap: 20px;
+    padding: 0;
+    border-left: 0;
+  }
+
+  /* La línea, en la fila del medio */
+  .timeline-horizontal::before {
+    content: '';
+    grid-row: 2;
+    grid-column: 1 / -1;
+    align-self: center;
+    height: 2px;
+    background: var(--rosa-viejo);
+  }
+
+  .timeline-horizontal .timeline-item.is-top {
+    grid-row: 1;
+    align-self: end;
+  }
+
+  .timeline-horizontal .timeline-item.is-bottom {
+    grid-row: 3;
+    align-self: start;
+  }
+
+  /* Punto sobre la línea */
+  .timeline-horizontal .timeline-item::before {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .timeline-horizontal .timeline-item.is-top::before {
+    top: calc(100% + 20px);
+  }
+
+  .timeline-horizontal .timeline-item.is-bottom::before {
+    top: -36px;
+  }
+
+  /* Palito que une la tarjeta con el punto */
+  .timeline-horizontal .timeline-item::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    width: 2px;
+    height: 20px;
+    transform: translateX(-50%);
+    background: var(--rosa-viejo);
+  }
+
+  .timeline-horizontal .timeline-item.is-top::after {
+    top: calc(100% + 2px);
+  }
+
+  .timeline-horizontal .timeline-item.is-bottom::after {
+    bottom: calc(100% + 2px);
+  }
+}

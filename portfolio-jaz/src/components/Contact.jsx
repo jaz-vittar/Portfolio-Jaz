@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { links } from '../data/portfolio';
 import SectionTitle from './SectionTitle';
 import Icon from './Icon';
+import '../styles/sections/contact.css';
 
 const socials = [
   { icon: 'github', label: 'GitHub', href: links.github },

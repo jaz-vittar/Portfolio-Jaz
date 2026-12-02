@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { navItems, links } from '../data/portfolio';
 import Icon from './Icon';
+import '../styles/sections/navbar.css';
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);

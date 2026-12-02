@@ -13,39 +13,70 @@ import expressLogo from '../assets/logos/express.svg';
 import mysqlLogo from '../assets/logos/mysql.svg';
 import mongodbLogo from '../assets/logos/mongodb.svg';
 
+/*
+  TRADUCCIONES
+  Los textos que cambian con el botón ES / EN se escriben así:
+    { es: 'Texto en español', en: 'Text in English' }
+  Los que son iguales en los dos idiomas (nombres de tecnologías, links) quedan como texto simple.
+*/
+
 export const links = {
     github: 'https://github.com/jaz-vittar',
     linkedin: 'https://www.linkedin.com/in/jazm%C3%ADn-vittar-b61697453/',
-    email: 'jazminvittar0805@gmail.com',
+    email: 'jazminvittar0805@gmail.com', // a este mail llegan los mensajes del formulario
+    whatsapp: '5493815959009',
     instagram: 'https://www.instagram.com/jaz_vittar/',
-    cv: '/CV-Jazmin-Vittar.pdf',
+    // El botón "Descargar CV" baja el del idioma en el que esté la página
+    cv: { es: '/CV-Jazmin-Vittar.pdf', en: '/CV-Jazmin-Vittar-EN.pdf' },
 };
 
 export const navItems = [
-    { id: 'inicio', label: 'Inicio' },
-    { id: 'sobre', label: 'Sobre mí' },
-    { id: 'habilidades', label: 'Habilidades' },
-    { id: 'proyectos', label: 'Proyectos' },
-    { id: 'formacion', label: 'Formación' },
-    { id: 'contacto', label: 'Contacto' },
+    { id: 'inicio', label: { es: 'Inicio', en: 'Home' } },
+    { id: 'sobre', label: { es: 'Sobre mí', en: 'About me' } },
+    { id: 'habilidades', label: { es: 'Habilidades', en: 'Skills' } },
+    { id: 'proyectos', label: { es: 'Proyectos', en: 'Projects' } },
+    { id: 'formacion', label: { es: 'Formación', en: 'Education' } },
+    { id: 'contacto', label: { es: 'Contacto', en: 'Contact' } },
 ];
 
 export const aboutCards = [
-    { icon: 'laptop', title: 'Creatividad', text: 'Ideas que inspiran.' },
-    { icon: 'heart', title: 'Aprendizaje', text: 'Siempre en proceso.' },
-    { icon: 'star', title: 'Desarrollo', text: 'Construyo soluciones.' },
+    {
+        icon: 'laptop',
+        title: { es: 'Creatividad', en: 'Creativity' },
+        text: { es: 'Ideas que inspiran.', en: 'Ideas that inspire.' },
+    },
+    {
+        icon: 'heart',
+        title: { es: 'Aprendizaje', en: 'Learning' },
+        text: { es: 'Siempre en proceso.', en: 'Always in progress.' },
+    },
+    {
+        icon: 'star',
+        title: { es: 'Desarrollo', en: 'Development' },
+        text: { es: 'Construyo soluciones.', en: 'I build solutions.' },
+    },
 ];
 
 export const skillGroups = [
     { title: 'Frontend', items: ['HTML', 'CSS', 'JavaScript', 'React'] },
     { title: 'Backend', items: ['Node.js', 'Express.js'] },
-    { title: 'Bases de datos', items: ['MySQL Workbench', 'MongoDB'] },
-    { title: 'Herramientas', items: ['Git', 'GitHub', 'VS Code', 'Canva'] },
+    { title: { es: 'Bases de datos', en: 'Databases' }, items: ['MySQL Workbench', 'MongoDB'] },
+    { title: { es: 'Herramientas', en: 'Tools' }, items: ['Git', 'GitHub', 'VS Code', 'Canva'] },
     {
-        title: 'En exploración',
-        note: 'Lo que voy a estudiar en 2027 en la Lic. en Diseño Gráfico.',
+        title: { es: 'En exploración', en: 'Exploring' },
+        note: {
+            es: 'Lo que voy a estudiar en 2027 en la Lic. en Diseño Gráfico.',
+            en: "What I'll study in 2027 in my Bachelor's in Graphic Design.",
+        },
         upcoming: true,
-        items: ['Tipografía', 'Morfología', 'Comunicación visual', 'Medios digitales', 'Proyectual', 'Historia del arte y diseño'],
+        items: [
+            { es: 'Tipografía', en: 'Typography' },
+            { es: 'Morfología', en: 'Morphology' },
+            { es: 'Comunicación visual', en: 'Visual communication' },
+            { es: 'Medios digitales', en: 'Digital media' },
+            { es: 'Proyectual', en: 'Design studio' },
+            { es: 'Historia del arte y diseño', en: 'Art & design history' },
+        ],
     },
 ];
 
@@ -68,7 +99,7 @@ export const skillLogos = {
     'Canva': canvaLogo,
 };
 
-// Ítems sin logo de marca: usan un ícono de Icon.jsx
+// Ítems sin logo de marca: usan un ícono de Icon.jsx (se buscan por el nombre en español)
 export const skillIcons = {
     'Tipografía': 'type',
     'Morfología': 'shapes',
@@ -78,30 +109,52 @@ export const skillIcons = {
     'Historia del arte y diseño': 'landmark',
 };
 
-export const softSkills = ['Comunicación', 'Trabajo en equipo', 'Organización', 'Aprendizaje rápido', 'Resolución de problemas', 'Manejo del estrés'];
+export const softSkills = [
+    { es: 'Comunicación', en: 'Communication' },
+    { es: 'Trabajo en equipo', en: 'Teamwork' },
+    { es: 'Organización', en: 'Organization' },
+    { es: 'Aprendizaje rápido', en: 'Fast learner' },
+    { es: 'Resolución de problemas', en: 'Problem solving' },
+    { es: 'Manejo del estrés', en: 'Stress management' },
+];
 
-export const languages = ['Español · nativo', 'Inglés · intermedio'];
+export const languages = [
+    { es: 'Español · nativo', en: 'Spanish · native' },
+    { es: 'Inglés · intermedio', en: 'English · intermediate' },
+];
 
 export const projects = [
     {
-        title: 'Gestión de stock: Giorgini Panetteria',
-        kind: 'SISTEMA DE GESTIÓN',
-        category: 'Desarrollo',
-        description: 'Aplicación web responsive que desarrollé junto a una compañera para el depósito de una panadería real, en reemplazo del registro en papel. Controla el stock por lote con salida automática por FEFO, permite la carga masiva desde Excel o CSV, emite alertas de stock bajo y de vencimientos, y genera reportes en PDF y Excel.',
+        title: {
+            es: 'Gestión de stock: Giorgini Panetteria',
+            en: 'Stock management: Giorgini Panetteria',
+        },
+        kind: { es: 'SISTEMA DE GESTIÓN', en: 'MANAGEMENT SYSTEM' },
+        category: 'Desarrollo', // 'Desarrollo' o 'Diseño' (lo usan los filtros)
+        description: {
+            es: 'Aplicación web responsive que desarrollé junto a una compañera para el depósito de una panadería real, en reemplazo del registro en papel. Controla el stock por lote con salida automática por FEFO, permite la carga masiva desde Excel o CSV, emite alertas de stock bajo y de vencimientos, y genera reportes en PDF y Excel.',
+            en: 'Responsive web app I built with a classmate for the warehouse of a real bakery, replacing their paper records. It tracks stock by batch with automatic FEFO dispatch, supports bulk uploads from Excel or CSV, sends low-stock and expiration alerts, and generates PDF and Excel reports.',
+        },
         tags: ['MySQL', 'JavaScript', 'HTML', 'CSS'],
         image: '/giorgini.png', // archivos de /public se usan con "/" al principio
     },
     {
         title: 'Listengram',
-        kind: 'RED SOCIAL',
+        kind: { es: 'RED SOCIAL', en: 'SOCIAL NETWORK' },
         category: 'Desarrollo',
-        description: 'Red social para amantes de la música que desarrollé en equipo durante el curso de Rolling Code. Permite puntuar canciones y álbumes, escribir reseñas, crear playlists, descubrir artistas y conectar con personas de gustos musicales similares.',
+        description: {
+            es: 'Red social para amantes de la música que desarrollé en equipo durante el curso de Rolling Code. Permite puntuar canciones y álbumes, escribir reseñas, crear playlists, descubrir artistas y conectar con personas de gustos musicales similares.',
+            en: 'A social network for music lovers that I built as part of a team during the Rolling Code course. Users can rate songs and albums, write reviews, create playlists, discover artists and connect with people who share their taste in music.',
+        },
         tags: ['HTML', 'CSS', 'Bootstrap'],
         // "Mi parte": aparece en la tarjeta solo si el proyecto lo tiene
         myRole: [
-            'Propuse y desarrollé la idea.',
-            'Aporté ideas para el diseño del mockup.',
-            'Desarrollé completas las páginas de perfil de usuario, configuración y error 404.',
+            { es: 'Propuse y desarrollé la idea.', en: 'I proposed and developed the idea.' },
+            { es: 'Aporté ideas para el diseño del mockup.', en: 'I contributed ideas for the mockup design.' },
+            {
+                es: 'Desarrollé completas las páginas de perfil de usuario, configuración y error 404.',
+                en: 'I fully developed the user profile, settings and 404 error pages.',
+            },
         ],
         image: '/listengram.png',
         demo: '#',
@@ -110,25 +163,43 @@ export const projects = [
 
 export const education = [
     {
-        period: '2024 — Dic. 2026',
-        status: 'En curso',
-        title: 'Tecnicatura Universitaria en Programación',
-        place: 'UTN — Facultad Regional Tucumán',
-        text: 'Fundamentos de programación, bases de datos y desarrollo de software.',
+        period: { es: '2024 — Dic. 2026', en: '2024 — Dec. 2026' },
+        status: { es: 'En curso', en: 'In progress' },
+        title: {
+            es: 'Tecnicatura Universitaria en Programación',
+            en: 'University Technical Degree in Programming',
+        },
+        place: {
+            es: 'UTN — Facultad Regional Tucumán',
+            en: 'UTN — Facultad Regional Tucumán (National Technological University, Tucumán Regional Faculty)',
+        },
+        text: {
+            es: 'Fundamentos de programación, bases de datos y desarrollo de software.',
+            en: 'Programming fundamentals, databases and software development.',
+        },
     },
     {
-        period: '2026 — Ene. 2027',
-        status: 'En curso',
-        title: 'Curso Fullstack',
+        period: { es: '2026 — Ene. 2027', en: '2026 — Jan. 2027' },
+        status: { es: 'En curso', en: 'In progress' },
+        title: { es: 'Curso Fullstack', en: 'Full Stack Course' },
         place: 'RollingCode School',
-        text: 'Desarrollo web con HTML, CSS, JavaScript, React, Node.js, Express y bases de datos.',
+        text: {
+            es: 'Desarrollo web con HTML, CSS, JavaScript, React, Node.js, Express y bases de datos.',
+            en: 'Web development with HTML, CSS, JavaScript, React, Node.js, Express and databases.',
+        },
     },
     {
         period: '2027',
-        status: 'Próximamente',
+        status: { es: 'Próximamente', en: 'Coming soon' },
         upcoming: true,
-        title: 'Licenciatura en Diseño Gráfico',
-        place: 'UNSTA — Universidad del Norte Santo Tomás de Aquino',
-        text: 'Para sumar diseño, tipografía y comunicación visual a lo que ya hago con código.',
+        title: { es: 'Licenciatura en Diseño Gráfico', en: "Bachelor's Degree in Graphic Design" },
+        place: {
+            es: 'UNSTA — Universidad del Norte Santo Tomás de Aquino',
+            en: 'UNSTA — Universidad del Norte Santo Tomás de Aquino (Northern University Saint Thomas Aquinas)',
+        },
+        text: {
+            es: 'Para sumar diseño, tipografía y comunicación visual a lo que ya hago con código.',
+            en: 'To add design, typography and visual communication to what I already do with code.',
+        },
     },
 ];

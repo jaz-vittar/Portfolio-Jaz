@@ -19,8 +19,8 @@ const paths = {
   eye: <><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></>,
   compass: <><circle cx="12" cy="5" r="2" /><path d="M11 7L6 20M13 7l5 13M8.5 15h7" /></>,
   landmark: <path d="M3 21h18M5 18v-7M9.5 18v-7M14.5 18v-7M19 18v-7M3 11l9-6 9 6z" />,
-  copy:<><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 012-2h8" /></>,
-  check: <path d="M5 12.5l4.5 4.5L19 7.5" />,
+  globe: <><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z" /></>,
+  whatsapp:<><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1112 20.5a8.5 8.5 0 01-4.3-1.2z" /><path d="M9 8.5c0 3.2 2.3 6 5.5 6.5l1-1.4-1.8-.9-.8.8a4.5 4.5 0 01-2.4-2.4l.8-.8-.9-1.8z" /></>,
   instagram:<><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><path d="M17.5 6.5v.01" /></>,
 };
 

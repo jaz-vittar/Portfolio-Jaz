@@ -2,43 +2,24 @@ import { useState } from 'react';
 import { links } from '../data/portfolio';
 import SectionTitle from './SectionTitle';
 import Icon from './Icon';
+import useLang from '../i18n/useLang';
 import '../styles/sections/contact.css';
 
-const socials = [
-  { icon: 'github', label: 'GitHub', href: links.github },
-  { icon: 'linkedin', label: 'LinkedIn', href: links.linkedin },
-  { icon: 'mail', label: 'Email', copy: links.email },
-  { icon: 'instagram', label: 'Instagram', href: links.instagram },
-];
-
-// Botón "Email": copia el mail al portapapeles y muestra "¡Copiado!" por 2 segundos
-function CopyEmailButton({ email }) {
-  const [copied, setCopied] = useState(false);
-
-  const copy = async () => {
-    try {
-      await navigator.clipboard.writeText(email);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
-    } catch {
-      // Si el navegador no deja copiar, abre el programa de correo
-      window.location.href = `mailto:${email}`;
-    }
-  };
-
-  return (
-    <button
-      type="button"
-      className={`social social-copy${copied ? ' is-copied' : ''}`}
-      onClick={copy}
-      aria-label={copied ? 'Email copiado' : `Copiar email: ${email}`}
-    >
-      <Icon name={copied ? 'check' : 'mail'} size={22} />
-      <span aria-live="polite">{copied ? '¡Copiado!' : 'Email'}</span>    </button>
-  );
-}
-
 export default function Contact() {
+  const { t } = useLang();
+
+  // WhatsApp abre un chat con un mensaje inicial ya escrito (en el idioma de la página)
+  const waText = t(
+    '¡Hola Jazmín! Vi tu portfolio y quería contactarte.',
+    'Hi Jazmín! I saw your portfolio and wanted to get in touch.'
+  );
+  const socials = [
+    { icon: 'github', label: 'GitHub', href: links.github },
+    { icon: 'linkedin', label: 'LinkedIn', href: links.linkedin },
+    { icon: 'whatsapp', label: 'WhatsApp', href: `https://wa.me/${links.whatsapp}?text=${encodeURIComponent(waText)}` },
+    { icon: 'instagram', label: 'Instagram', href: links.instagram },
+  ];
+
   const emptyForm = { nombre: '', email: '', asunto: '', mensaje: '', _honey: '' };
   const [form, setForm] = useState(emptyForm);
   // 'idle' | 'sending' | 'ok' | 'error'
@@ -82,40 +63,39 @@ export default function Contact() {
     <section id="contacto" className="section">
       <div className="container section-split">
         <div className="contact-info">
-          <SectionTitle number="06" title="Contacto">
-            ¿Tenés una idea o proyecto en mente? <em className="contact-em">Hablemos.</em>
+          <SectionTitle number="06" title={t('Contacto', 'Contact')}>
+            {t('¿Tenés una idea o proyecto en mente?', 'Have an idea or project in mind?')}{' '}
+            <em className="contact-em">{t('Hablemos.', "Let's talk.")}</em>
           </SectionTitle>
           <div className="socials">
-            {socials.map((s) =>
-              s.copy ? (
-                <CopyEmailButton key={s.icon} email={s.copy} />
-              ) : (
-                <a key={s.icon} href={s.href} className="social" target="_blank" rel="noreferrer">
-                  <Icon name={s.icon} size={22} /> {s.label}
-                </a>
-              )
-            )}
+            {socials.map((s) => (
+              <a key={s.icon} href={s.href} className="social" target="_blank" rel="noreferrer">
+                <Icon name={s.icon} size={22} /> {s.label}
+              </a>
+            ))}
           </div>
         </div>
 
         <form className="contact-form" onSubmit={handleSubmit}>
           <div className="form-row">
             <label>
-              Nombre
-              <input name="nombre" type="text" placeholder="Tu nombre" required value={form.nombre} onChange={handleChange} />
+              {t('Nombre', 'Name')}
+              <input name="nombre" type="text" placeholder={t('Tu nombre', 'Your name')} required value={form.nombre} onChange={handleChange} />
             </label>
             <label>
               Email
-              <input name="email" type="email" placeholder="tu@email.com" required value={form.email} onChange={handleChange} />
+              <input name="email" type="email" placeholder={t('tu@email.com', 'you@email.com')} required value={form.email} onChange={handleChange} />
             </label>
           </div>
           <label>
-            <span>Asunto <span className="form-optional">(opcional)</span></span>
-            <input name="asunto" type="text" placeholder="Ej: Propuesta de trabajo" maxLength="80" value={form.asunto} onChange={handleChange} />
+            <span>
+              {t('Asunto', 'Subject')} <span className="form-optional">({t('opcional', 'optional')})</span>
+            </span>
+            <input name="asunto" type="text" placeholder={t('Ej: Propuesta de trabajo', 'E.g. Job opportunity')} maxLength="80" value={form.asunto} onChange={handleChange} />
           </label>
           <label>
-            Mensaje
-            <textarea name="mensaje" rows="5" placeholder="Contame sobre tu idea…" required value={form.mensaje} onChange={handleChange} />
+            {t('Mensaje', 'Message')}
+            <textarea name="mensaje" rows="5" placeholder={t('Contame sobre tu idea…', 'Tell me about your idea…')} required value={form.mensaje} onChange={handleChange} />
           </label>
           {/* Campo oculto: las personas no lo ven, los bots de spam sí lo completan */}
           <input
@@ -129,14 +109,17 @@ export default function Contact() {
             aria-hidden="true"
           />
           <button type="submit" className="btn btn-primary" disabled={status === 'sending'}>
-            {status === 'sending' ? 'Enviando…' : 'Enviame un mensaje →'}
+            {status === 'sending' ? t('Enviando…', 'Sending…') : t('Enviame un mensaje →', 'Send me a message →')}
           </button>
           {status === 'ok' && (
-            <p className="form-status form-status-ok" role="status">¡Gracias! Tu mensaje llegó, te respondo pronto.</p>
+            <p className="form-status form-status-ok" role="status">
+              {t('¡Gracias! Tu mensaje llegó, te respondo pronto.', "Thanks! Your message was sent — I'll get back to you soon.")}
+            </p>
           )}
           {status === 'error' && (
             <p className="form-status form-status-error" role="alert">
-              No se pudo enviar. Probá de nuevo o escribime a <a href={`mailto:${links.email}`}>{links.email}</a>.
+              {t('No se pudo enviar. Probá de nuevo o escribime a', "Your message couldn't be sent. Please try again or email me at")}{' '}
+              <a href={`mailto:${links.email}`}>{links.email}</a>.
             </p>
           )}
         </form>

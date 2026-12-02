@@ -1,0 +1,7 @@
+# Configuración de Netlify
+# El portfolio está dentro de la carpeta "portfolio-jaz", no en la raíz del repositorio.
+
+[build]
+  base = "portfolio-jaz"      # carpeta donde está el package.json
+  command = "npm run build"   # genera la versión final del sitio
+  publish = "dist"            # carpeta que se publica (dentro de portfolio-jaz)

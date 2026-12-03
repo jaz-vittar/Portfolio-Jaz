@@ -22,7 +22,7 @@ import mongodbLogo from '../assets/logos/mongodb.svg';
 
 export const links = {
     github: 'https://github.com/jaz-vittar',
-    linkedin: 'https://www.linkedin.com/in/jazm%C3%ADn-vittar-b61697453/',
+    linkedin: 'https://www.linkedin.com/in/jazmin-vittar', // los links externos siempre con https://
     email: 'jazminvittar0805@gmail.com', // a este mail llegan los mensajes del formulario
     whatsapp: '5493815959009',
     instagram: 'https://www.instagram.com/jaz_vittar/',

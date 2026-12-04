@@ -153,7 +153,7 @@ export const projects = [
             },
         ],
         image: '/listengram.png',
-        demo: 'https://listengram.netlify.app/',
+        demo: 'https://demo-listengram.netlify.app/',
     },
 ];
 

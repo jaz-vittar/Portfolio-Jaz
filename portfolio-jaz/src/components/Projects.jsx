@@ -93,6 +93,7 @@ export default function Projects() {
                         {t('Ver demo', 'View demo')} ↗
                       </a>
                     )}
+                    {p.demo && p.demoNote && <span className="project-demo-note">{tr(p.demoNote)}</span>}
                   </div>
                 )}
               </div>

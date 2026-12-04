@@ -142,7 +142,7 @@ export const projects = [
             es: 'Red social para amantes de la música que desarrollé en equipo durante el curso de Rolling Code. Permite puntuar canciones y álbumes, escribir reseñas, crear playlists, descubrir artistas y conectar con personas de gustos musicales similares.',
             en: 'A social network for music lovers that I built as part of a team during the Rolling Code course. Users can rate songs and albums, write reviews, create playlists, discover artists and connect with people who share their taste in music.',
         },
-        tags: ['HTML', 'CSS', 'Bootstrap'],
+        tags: ['HTML', 'CSS', 'JavaScript', 'Bootstrap'],
         // "Mi parte": aparece en la tarjeta solo si el proyecto lo tiene
         myRole: [
             { es: 'Propuse y desarrollé la idea.', en: 'I proposed and developed the idea.' },
@@ -154,6 +154,11 @@ export const projects = [
         ],
         image: '/listengram.png',
         demo: 'https://demo-listengram.netlify.app/',
+        // Aclaración que aparece al lado de "Ver demo" (opcional)
+        demoNote: {
+            es: 'Versión demo, no el proyecto final. No necesitás iniciar sesión: tocás y entrás.',
+            en: "Demo version, not the final project. No login needed: just click and you're in.",
+        },
     },
 ];
 

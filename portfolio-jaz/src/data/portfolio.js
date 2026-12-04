@@ -63,19 +63,17 @@ export const skillGroups = [
     { title: { es: 'Bases de datos', en: 'Databases' }, items: ['MySQL Workbench', 'MongoDB'] },
     { title: { es: 'Herramientas', en: 'Tools' }, items: ['Git', 'GitHub', 'VS Code', 'Canva'] },
     {
-        title: { es: 'En exploración', en: 'Exploring' },
+        title: { es: 'Próximo capítulo', en: 'Next chapter' },
         note: {
-            es: 'Lo que voy a estudiar en 2027 en la Lic. en Diseño Gráfico.',
-            en: "What I'll study in 2027 in my Bachelor's in Graphic Design.",
+            es: 'Esto recién empieza: en 2027, el código se encuentra con el diseño gráfico.',
+            en: 'This is just the beginning: in 2027, code meets graphic design.',
         },
         upcoming: true,
         items: [
+            { es: 'Maquetación', en: 'Layout design' },
             { es: 'Tipografía', en: 'Typography' },
-            { es: 'Morfología', en: 'Morphology' },
-            { es: 'Comunicación visual', en: 'Visual communication' },
-            { es: 'Medios digitales', en: 'Digital media' },
-            { es: 'Proyectual', en: 'Design studio' },
-            { es: 'Historia del arte y diseño', en: 'Art & design history' },
+            { es: 'Historia del diseño', en: 'Design history' },
+            { es: 'Branding', en: 'Branding' },
         ],
     },
 ];
@@ -101,12 +99,10 @@ export const skillLogos = {
 
 // Ítems sin logo de marca: usan un ícono de Icon.jsx (se buscan por el nombre en español)
 export const skillIcons = {
+    'Maquetación': 'layout',
     'Tipografía': 'type',
-    'Morfología': 'shapes',
-    'Comunicación visual': 'eye',
-    'Medios digitales': 'laptop',
-    'Proyectual': 'compass',
-    'Historia del arte y diseño': 'landmark',
+    'Historia del diseño': 'landmark',
+    'Branding': 'brand',
 };
 
 export const softSkills = [

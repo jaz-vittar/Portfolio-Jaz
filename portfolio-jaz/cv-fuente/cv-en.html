@@ -1,0 +1,117 @@
+<!doctype html>
+<!--
+  Fuente del CV en inglés (public/CV-Jazmin-Vittar-EN.pdf).
+  Para regenerar el PDF después de editar este archivo:
+    powershell -ExecutionPolicy Bypass -File .\cv-fuente\generar-pdf.ps1
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jazmín Vittar - CV</title>
+<style>
+  @page { size: Letter; margin: 0.85in 1in 0.9in; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 12pt;
+    line-height: 1.2;
+    color: #000;
+  }
+  header { text-align: center; }
+  h1 { font-size: 18pt; margin: 0 0 6pt; }
+  .role { font-weight: bold; margin: 0 0 6pt; }
+  .contact { margin: 0 0 6pt; }
+  a { color: #0563c1; }
+  h2 {
+    text-align: center;
+    font-size: 14pt;
+    margin: 28pt 0 12pt;
+    break-after: avoid;
+  }
+  h2 .q { font-family: 'Segoe UI Symbol', 'Times New Roman', serif; font-size: 12pt; }
+  p { margin: 0 0 8pt; }
+  .item { margin: 0 0 8pt; text-align: justify; }
+  ul { margin: 6pt 0 8pt; padding-left: 0.7in; text-align: justify; }
+  li { margin: 0 0 2pt; padding-left: 6pt; }
+  ul.dash { list-style: none; }
+  ul.dash li { position: relative; }
+  ul.dash li::before { content: '•'; position: absolute; left: -22pt; }
+  ul.soft { padding-left: 0.55in; font-size: 11pt; }
+  /* Que un proyecto o una sección corta no quede partido entre dos páginas */
+  .project, .keep { break-inside: avoid; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Jazmín Vittar</h1>
+    <p class="role">Full Stack Developer in Training</p>
+    <p class="contact">Yerba Buena, Tucumán, Argentina | +54 9 381 595-9009 | jazminvittar0805@gmail.com</p>
+    <p><a href="https://www.linkedin.com/in/jazmin-vittar">LinkedIn</a> | <a href="https://jazmin-vittar-portfolio.netlify.app/">My portfolio</a></p>
+  </header>
+
+  <h2>——— <span class="q">❝</span> Professional Summary <span class="q">❞</span> ———</h2>
+  <p>
+    Student of the University Technical Degree in Programming at UTN-FRT and the Full Stack program
+    at RollingCode School. Knowledge of frontend and backend web development, using technologies such
+    as JavaScript, React, Node.js, Express, and SQL and NoSQL databases. Took part in the collaborative
+    development of a stock management system for a real business and of a complete online store,
+    from the visual identity to the frontend. I am eager to keep growing in
+    software development and to build functional, intuitive and visually polished digital solutions.
+  </p>
+
+  <h2>——— <span class="q">❝</span> Education <span class="q">❞</span> ———</h2>
+  <p class="item"><b>University Technical Degree in Programming</b> – UTN, Facultad Regional Tucumán (National Technological University, Tucumán Regional Faculty) | <i>2024 – Dec. 2026 (in progress)</i></p>
+  <p class="item"><b>Full Stack Course</b> – RollingCode School | <i>2026 – Jan. 2027 (in progress)</i></p>
+  <p class="item"><b>High School Diploma</b> – Colegio Santa Rosa, Sede Centro (Santa Rosa School, Downtown Campus) | <i>2018 – 2023</i></p>
+
+  <h2>——— <span class="q">❝</span> Projects <span class="q">❞</span> ———</h2>
+  <div class="project">
+    <p class="item"><b>Hibia</b> – Online store, team project | <i>React, Vite, Bootstrap, Node.js, Express, PostgreSQL</i></p>
+    <ul class="dash">
+      <li>Online women's clothing store: catalog by category with size and color filters, favorites, coupons and shipping.</li>
+      <li>Customer accounts with order history and an admin panel to manage products, orders and categories.</li>
+      <li>I designed the brand's visual identity (logo, palette and typefaces) and the mockups, developed the store and admin panel frontend, connected it to the API and deployed it on Vercel.</li>
+    </ul>
+  </div>
+  <div class="project">
+    <p class="item"><b>Stock Management: Giorgini Panetteria</b> – Management system, team project | <i>MySQL, JavaScript, HTML, CSS</i></p>
+    <ul class="dash">
+      <li>Responsive web app for the warehouse of a real bakery, replacing paper-based records.</li>
+      <li>Batch-level stock control with automatic FEFO dispatch and bulk uploads from Excel or CSV.</li>
+      <li>Low-stock and expiration alerts; PDF and Excel reports.</li>
+    </ul>
+  </div>
+  <div class="project">
+    <p class="item"><b>Listengram</b> – Social network, team project (RollingCode) | <i>HTML, CSS, JavaScript, Bootstrap</i></p>
+    <ul class="dash">
+      <li>Social network for music lovers: rate songs and albums, write reviews and create playlists.</li>
+      <li>Artist discovery and connections between people with similar music tastes.</li>
+    </ul>
+  </div>
+
+  <div class="keep">
+    <h2>——— <span class="q">❝</span> Technical Skills <span class="q">❞</span> ———</h2>
+    <p class="item"><b>Frontend:</b> HTML, CSS, JavaScript, React.</p>
+    <p class="item"><b>Backend:</b> Node.js, Express.js.</p>
+    <p class="item"><b>Databases:</b> MySQL, MongoDB.</p>
+    <p class="item"><b>Tools:</b> Git, GitHub, Visual Studio Code, MySQL Workbench.</p>
+    <p class="item"><b>Other tools:</b> Canva, Microsoft Office.</p>
+  </div>
+
+  <div class="keep">
+    <h2>——— <span class="q">❝</span> Languages <span class="q">❞</span> ———</h2>
+    <p class="item"><b>Spanish:</b> native. <b>English:</b> intermediate.</p>
+  </div>
+
+  <div class="keep">
+    <h2>——— <span class="q">❝</span> Soft Skills <span class="q">❞</span> ———</h2>
+    <ul class="soft">
+      <li>Teamwork and communication.</li>
+      <li>Organization and responsibility.</li>
+      <li>Ability to learn and adapt.</li>
+      <li>Attention to detail and problem solving.</li>
+    </ul>
+  </div>
+</body>
+</html>

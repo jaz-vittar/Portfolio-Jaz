@@ -132,7 +132,7 @@ export const projects = [
             en: 'Responsive web app I built with a classmate for the warehouse of a real bakery, replacing their paper records. It tracks stock by batch with automatic FEFO dispatch, supports bulk uploads from Excel or CSV, sends low-stock and expiration alerts, and generates PDF and Excel reports.',
         },
         tags: ['MySQL', 'JavaScript', 'HTML', 'CSS'],
-        image: '/giorgini.png', // archivos de /public se usan con "/" al principio
+        image: '/giorgini.jpg', // archivos de /public se usan con "/" al principio
     },
     {
         title: 'Listengram',
@@ -152,12 +152,46 @@ export const projects = [
                 en: 'I fully developed the user profile, settings and 404 error pages.',
             },
         ],
-        image: '/listengram.png',
+        image: '/listengram.jpg',
         demo: 'https://demo-listengram.netlify.app/',
         // Aclaración que aparece al lado de "Ver demo" (opcional)
         demoNote: {
             es: 'Versión demo, no el proyecto final. No necesitás iniciar sesión: tocás y entrás.',
             en: "Demo version, not the final project. No login needed: just click and you're in.",
+        },
+    },
+    {
+        title: 'Hibia',
+        kind: { es: 'TIENDA ONLINE', en: 'ONLINE STORE' },
+        category: 'Desarrollo',
+        description: {
+            es: 'Tienda online de ropa de mujer que desarrollé junto a María José Andrada. Se puede recorrer el catálogo por categorías y filtrarlo por talle y color, guardar favoritos y comprar con cupones y envío. Tiene cuentas de cliente con historial de pedidos y un panel de administración para gestionar productos, pedidos y categorías.',
+            en: "An online women's clothing store I built with María José Andrada. Shoppers can browse the catalog by category, filter by size and color, save favorites and check out with coupons and shipping. It includes customer accounts with order history and an admin panel to manage products, orders and categories.",
+        },
+        tags: ['React', 'Vite', 'Bootstrap', 'Node.js', 'Express', 'PostgreSQL'],
+        myRole: [
+            {
+                es: 'Diseñé la identidad visual de la marca (logo, paleta y tipografías) y el mockup de la tienda y del panel.',
+                en: "I designed the brand's visual identity (logo, color palette and typefaces) and the mockups for the store and the admin panel.",
+            },
+            {
+                es: 'Desarrollé el front de la tienda y del panel de administración.',
+                en: 'I developed the frontend of the store and the admin panel.',
+            },
+            {
+                es: 'Armé el catálogo, la bolsa, los favoritos, Mi cuenta y las páginas del panel, adaptadas a celular y escritorio.',
+                en: 'I built the catalog, shopping bag, favorites, My account and the admin pages, responsive for mobile and desktop.',
+            },
+            {
+                es: 'Conecté las pantallas a la API que hizo mi compañera y publiqué el sitio en Vercel.',
+                en: 'I connected the screens to the API my teammate built and deployed the site on Vercel.',
+            },
+        ],
+        image: '/hibia.jpg',
+        demo: 'https://tienda-de-ropa-hibia.vercel.app/',
+        demoNote: {
+            es: 'Podés crearte una cuenta con cualquier correo y hacer una compra de prueba. No se cobra nada.',
+            en: "You can sign up with any email and place a test order. You won't be charged.",
         },
     },
 ];

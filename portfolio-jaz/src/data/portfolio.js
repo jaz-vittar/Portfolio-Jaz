@@ -128,37 +128,29 @@ export const projects = [
         kind: { es: 'SISTEMA DE GESTIÓN', en: 'MANAGEMENT SYSTEM' },
         category: 'Desarrollo', // 'Desarrollo' o 'Diseño' (lo usan los filtros)
         description: {
-            es: 'Aplicación web responsive que desarrollé junto a una compañera para el depósito de una panadería real, en reemplazo del registro en papel. Controla el stock por lote con salida automática por FEFO, permite la carga masiva desde Excel o CSV, emite alertas de stock bajo y de vencimientos, y genera reportes en PDF y Excel.',
-            en: 'Responsive web app I built with a classmate for the warehouse of a real bakery, replacing their paper records. It tracks stock by batch with automatic FEFO dispatch, supports bulk uploads from Excel or CSV, sends low-stock and expiration alerts, and generates PDF and Excel reports.',
+            es: 'Sistema de stock a medida para el depósito de una panadería real, que desarrollé junto a mi compañera de carrera María José Andrada para reemplazar el registro en papel. Controla el stock por lote con vencimientos y salida automática por FEFO, registra entradas y salidas, permite actualizar el stock de forma masiva subiendo un Excel o CSV, gestiona proveedores, avisa cuando un producto tiene stock bajo o está por vencer y genera reportes en PDF y Excel. Tiene dos perfiles: el administrador ve todo el sistema y el operario solo registra movimientos.',
+            en: "A custom stock system for the warehouse of a real bakery, which I built with my classmate María José Andrada to replace their paper records. It tracks stock by batch with expiration dates and automatic FEFO dispatch, logs stock in and out, supports bulk stock updates by uploading an Excel or CSV file, manages suppliers, alerts when a product is running low or about to expire, and generates PDF and Excel reports. It has two roles: the admin sees the whole system, and the operator only logs movements.",
         },
-        tags: ['MySQL', 'JavaScript', 'HTML', 'CSS'],
-        image: '/giorgini.jpg', // archivos de /public se usan con "/" al principio
-    },
-    {
-        title: 'Listengram',
-        kind: { es: 'RED SOCIAL', en: 'SOCIAL NETWORK' },
-        category: 'Desarrollo',
-        description: {
-            es: 'Red social para amantes de la música que desarrollé en equipo durante el curso de Rolling Code. Permite puntuar canciones y álbumes, escribir reseñas, crear playlists, descubrir artistas y conectar con personas de gustos musicales similares.',
-            en: 'A social network for music lovers that I built as part of a team during the Rolling Code course. Users can rate songs and albums, write reviews, create playlists, discover artists and connect with people who share their taste in music.',
-        },
-        tags: ['HTML', 'CSS', 'JavaScript', 'Bootstrap'],
-        // "Mi parte": aparece en la tarjeta solo si el proyecto lo tiene
+        tags: ['JavaScript', 'HTML', 'CSS', 'Node.js', 'Express', 'MySQL'],
         myRole: [
-            { es: 'Propuse y desarrollé la idea.', en: 'I proposed and developed the idea.' },
-            { es: 'Aporté ideas para el diseño del mockup.', en: 'I contributed ideas for the mockup design.' },
             {
-                es: 'Desarrollé completas las páginas de perfil de usuario, configuración y error 404.',
-                en: 'I fully developed the user profile, settings and 404 error pages.',
+                es: 'Desarrollé todo el front: el login y las pantallas de inicio con gráfico, materia prima, movimientos, proveedores, reportes y alertas, conectadas a la API que hizo mi compañera.',
+                en: 'I developed the entire frontend: the login and the dashboard (with a chart), raw materials, movements, suppliers, reports and alerts screens, connected to the API my teammate built.',
+            },
+            {
+                es: 'Lo adapté para usarlo desde el celular en el depósito: las tablas pasan a tarjetas y los formularios y ventanas se acomodan a la pantalla.',
+                en: 'I made it work on phones for use in the warehouse: tables turn into cards, and forms and dialogs adapt to the screen.',
+            },
+            {
+                es: 'Agregué rutas protegidas por rol, con avisos de "sin acceso" y "sesión vencida", una página 404 propia y el bloqueo de esas acciones también en el backend.',
+                en: 'I added role-based protected routes with "no access" and "session expired" notices, a custom 404 page, and the same restrictions enforced on the backend.',
+            },
+            {
+                es: 'Publiqué el sistema: el front en Netlify y la API con la base MySQL en Railway.',
+                en: 'I deployed the system: the frontend on Netlify and the API with its MySQL database on Railway.',
             },
         ],
-        image: '/listengram.jpg',
-        demo: 'https://demo-listengram.netlify.app/',
-        // Aclaración que aparece al lado de "Ver demo" (opcional)
-        demoNote: {
-            es: 'Versión demo, no el proyecto final. No necesitás iniciar sesión: tocás y entrás.',
-            en: "Demo version, not the final project. No login needed: just click and you're in.",
-        },
+        image: '/giorgini.jpg', // archivos de /public se usan con "/" al principio
     },
     {
         title: 'Hibia',
@@ -192,6 +184,32 @@ export const projects = [
         demoNote: {
             es: 'Podés crearte una cuenta con cualquier correo y hacer una compra de prueba. No se cobra nada.',
             en: "You can sign up with any email and place a test order. You won't be charged.",
+        },
+    },
+    {
+        title: 'Listengram',
+        kind: { es: 'RED SOCIAL', en: 'SOCIAL NETWORK' },
+        category: 'Desarrollo',
+        description: {
+            es: 'Red social para amantes de la música que desarrollé en equipo durante el curso de Rolling Code. Permite puntuar canciones y álbumes, escribir reseñas, crear playlists, descubrir artistas y conectar con personas de gustos musicales similares.',
+            en: 'A social network for music lovers that I built as part of a team during the Rolling Code course. Users can rate songs and albums, write reviews, create playlists, discover artists and connect with people who share their taste in music.',
+        },
+        tags: ['HTML', 'CSS', 'JavaScript', 'Bootstrap'],
+        // "Mi parte": aparece en la tarjeta solo si el proyecto lo tiene
+        myRole: [
+            { es: 'Propuse y desarrollé la idea.', en: 'I proposed and developed the idea.' },
+            { es: 'Aporté ideas para el diseño del mockup.', en: 'I contributed ideas for the mockup design.' },
+            {
+                es: 'Desarrollé completas las páginas de perfil de usuario, configuración y error 404.',
+                en: 'I fully developed the user profile, settings and 404 error pages.',
+            },
+        ],
+        image: '/listengram.jpg',
+        demo: 'https://demo-listengram.netlify.app/',
+        // Aclaración que aparece al lado de "Ver demo" (opcional)
+        demoNote: {
+            es: 'Versión demo, no el proyecto final. No necesitás iniciar sesión: tocás y entrás.',
+            en: "Demo version, not the final project. No login needed: just click and you're in.",
         },
     },
 ];

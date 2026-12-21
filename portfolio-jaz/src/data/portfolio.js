@@ -187,6 +187,51 @@ export const projects = [
         },
     },
     {
+        title: {
+            es: 'de turno: Farmacias de turno en Tucumán',
+            en: 'de turno: On-duty pharmacies in Tucumán',
+        },
+        kind: { es: 'SITIO WEB', en: 'WEBSITE' },
+        category: 'Desarrollo',
+        description: {
+            es: 'Sitio para encontrar la farmacia de turno más cercana en San Miguel de Tucumán, Yerba Buena, Tafí Viejo y Banda del Río Salí. Muestra cuáles están abiertas ahora y las ordena por distancia. Tiene un mapa, un calendario de las próximas dos semanas con los feriados marcados y una consulta de medicamentos en prueba piloto. Se puede instalar como app en el celular y abre aunque no haya señal. Incluye un panel para que el equipo cargue turnos y farmacias, importe el cronograma oficial en PDF y administre quién tiene acceso.',
+            en: 'A site to find the nearest on-duty pharmacy in San Miguel de Tucumán, Yerba Buena, Tafí Viejo and Banda del Río Salí. It shows which ones are open right now and sorts them by distance. It has a map, a two-week calendar with holidays marked, and a medicine lookup in pilot testing. It can be installed as an app on your phone and opens even without signal. It includes a panel where the team loads shifts and pharmacies, imports the official PDF schedule and manages who has access.',
+        },
+        tags: ['React', 'Vite', 'React Router', 'Leaflet', 'Google Maps', 'CSS'],
+        myRole: [
+            {
+                es: 'Desarrollé todo el front a partir del mockup: el sitio público, con su vista de celular con pestañas, y el panel de administración con el ingreso y la recuperación de contraseña.',
+                en: 'I developed the entire frontend from the mockup: the public site, with its tabbed mobile view, and the admin panel with login and password recovery.',
+            },
+            {
+                es: 'Elegí la paleta, las tipografías y el logo, y agrandé los textos para que se lean cómodos en el celular.',
+                en: 'I chose the color palette, typefaces and logo, and enlarged the text so it reads comfortably on phones.',
+            },
+            {
+                es: 'Armé el mapa con Leaflet y la opción de Google Maps, la ubicación del usuario, los filtros por zona y el calendario desplazable.',
+                en: "I built the map with Leaflet and a Google Maps option, the user's location, the area filters and the scrollable calendar.",
+            },
+            {
+                es: 'Hice que funcione sin señal guardando el sitio y los últimos turnos en el celular, y que se pueda instalar como app.',
+                en: 'I made it work offline by storing the site and the latest shifts on the phone, and made it installable as an app.',
+            },
+            {
+                es: 'Revisé la accesibilidad (contraste, navegación con teclado, lectores de pantalla) y que se vea bien de 320 px a pantallas grandes.',
+                en: 'I reviewed accessibility (contrast, keyboard navigation, screen readers) and made sure it looks right from 320 px to large screens.',
+            },
+            {
+                es: 'Documenté la API que necesita el front y preparé datos de prueba para que se pueda desarrollar el backend.',
+                en: 'I documented the API the frontend needs and prepared test data so the backend can be built.',
+            },
+        ],
+        image: '/farmacia.jpg',
+        // demo: 'https://...', // ← falta el link: al agregarlo aparecen "Ver demo" y la nota de abajo
+        demoNote: {
+            es: 'Usá equipo@ejemplo.com / turnos2026 para entrar al panel. Los datos son de prueba y se reinician al recargar.',
+            en: 'Use equipo@ejemplo.com / turnos2026 to log in to the panel. The data is for testing and resets on reload.',
+        },
+    },
+    {
         title: 'Listengram',
         kind: { es: 'RED SOCIAL', en: 'SOCIAL NETWORK' },
         category: 'Desarrollo',

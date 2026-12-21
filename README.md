@@ -23,6 +23,7 @@ Reúne mis proyectos, las tecnologías con las que trabajo, mi formación y las 
 |---|---|---|
 | **Giorgini Panetteria** | Sistema de gestión de stock para una panadería real | JavaScript · Node.js · Express · MySQL |
 | **Hibia** | Tienda online de ropa de mujer, con identidad de marca propia · [demo](https://tienda-de-ropa-hibia.vercel.app/) | React · Vite · Node.js · Express · PostgreSQL |
+| **de turno** | Farmacias de turno en Tucumán, con mapa e instalable como app | React · Vite · React Router · Leaflet |
 | **Listengram** | Red social para amantes de la música · [demo](https://demo-listengram.netlify.app/) | HTML · CSS · JavaScript · Bootstrap |
 
 ## ✦ Tecnologías del portfolio
